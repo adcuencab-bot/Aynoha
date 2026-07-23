@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PI - APELLIDO1 APELLIDO2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>PI - CUENCA BARREZUETA</h1>
+    </div>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#conexion">Física + Química</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="#concepto">Concepto</a>
+      <a href="#reflexion">Reflexión</a>
+      <a href="contenido.html">Contenido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h2>La influencia de la luz en las plantas en un tiempo de 2 semanas</h2>
+
+      <p>
+        Esta página principal presenta el tema elegido y conecta con una segunda página
+        llamada contenido.html, donde se amplía la información investigada.
+      </p>
+
+      <div class="question">
+        <strong>Pregunta guía:</strong>
+        ¿Cómo influye la luz solar en el crecimiento de las plantas?
+      </div>
+
+      <button onclick="irAContenido()">Ir a la página de contenido</button>
+    </section>
+
+    <section id="conexion">
+      <h2>Conexión entre Física y Química</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Idea de Física</h3>
+          <p>
+           La luz solar es una forma de energía que se transmite mediante ondas
+electromagnéticas y puede ser absorbida por las hojas de las plantas.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Idea de Química</h3>
+          <p>
+           Las plantas realizan la fotosíntesis, lo cual es un proceso químico en
+el que transforman dióxido de carbono y agua en glucosa utilizando
+la energía de la luz para que la planta pueda estar saludable.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Conexión entre ambas materias</h3>
+          <p>
+           La física me ayuda a comprender cómo la luz llega a la planta en
+forma de energía, y la química explica cómo la planta utiliza esa
+energía para fabricar su propio alimento mediante la fotosíntesis.
+          </p>
+        </div>
+      </div>
+
+      <div class="science-image">
+        <h3>Imagen explicativa del fenómeno</h3>
+        <img src="proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+      </div>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes consultadas</h2>
+
+      <p>
+        Las fuentes deben ser académicas, educativas o institucionales.
+        No se debe escribir únicamente “Google” o “internet”.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tema</th>
+            <th>Autor</th>
+            <th>Fecha</th>
+            <th>Link académico</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>La luz y su efecto en las plantas</td>
+            <td>Carlos Eligio Hernández — Navarrete y Humberto Aguirre</td>
+            <td>Recibido: 10/01/2024
+Aceptado:26/02/2024</td>
+            <td><a href="https://elementos.buap.mx/directus/storage/uploads/00000009563.pdf" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="concepto">
+      <h2>Palabra científica obligatoria</h2>
+
+      <div class="keyword">
+        <strong>Fotosíntesis:</strong>
+        El conjunto de procesos químicos, producidos por los
+vegetales que tienen clorofila, por los que la energía de la luz se
+transforma en energía bioquímica; «síntesis (de los hidratos de
+carbono) realizada con el concurso de la luz como manantial de
+energía» (F.Q).
+      </div>
+
+      <button onclick="mostrarExplicacion()">Mostrar explicación sencilla</button>
+
+      <div id="extra-info" class="answer">
+        <p>
+          Es decir la fotosíntesis es el proceso mediante el cual las plantas producen su propio alimento utilizando la luz solar, el dióxido de carbono y el agua.
+        </p>
+      </div>
+    </section>
+
+    <section id="reflexion">
+      <h2>Decisión personal y dificultad presentada</h2>
+
+      <div class="reflection">
+        <div class="card">
+          <h3>Decisión personal tomada</h3>
+          <p>
+            Decidí este tema ya que me parece interesante y experimentar poner
+una planta en la luz y otra en una ubicación con sombra
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Dificultad o duda surgida</h3>
+          <p>
+           Tuve la dificultad para comprender como la energía de la luz se
+transforma en energía química que almacena glucosa haciendo una
+reacción en la planta asociando el tema con la física de igual forma
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | 2do BGU</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
